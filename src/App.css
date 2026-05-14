@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+}
+
+.container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.header {
+  text-align: center;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.title {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  margin: 5px;
+  opacity: 0.8;
+  font-size: 30px;
+}
+
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #06b6d4, #3b82f6);
+  color: white;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-weight: bold;
+}
+
+.name {
+  margin-bottom: 15px;
+  color: #0f172a;
+}
+
+.info {
+  color: #475569;
+  margin-bottom: 10px;
+}
+
+.company {
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.loading {
+  text-align: center;
+  margin-top: 100px;
+  color: white;
+  font-size: 20px;
+}
